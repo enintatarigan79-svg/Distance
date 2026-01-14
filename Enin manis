@@ -1,0 +1,6 @@
+routing distance
+static= 1
+RIP=120
+ripv2 =120
+ospf= 110
+eigrp= 90
